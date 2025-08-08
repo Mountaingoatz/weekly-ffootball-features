@@ -2,7 +2,7 @@
 
 > One‑shot with GPT‑5 from a single sentence prompt.
 
-![Dashboard screenshot](docs/screenshot.png)
+![Dashboard screenshot](docs/dashboard.png)
 
 End‑to‑end app that:
 1) Ingests weekly player stats
