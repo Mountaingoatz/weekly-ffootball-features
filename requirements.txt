@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+plotly
+streamlit
+requests
+pydantic
+python-dotenv
+pyyaml
+joblib
+nfl-data-py
+pyarrow
+statsmodels

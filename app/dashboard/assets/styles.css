@@ -1,0 +1,52 @@
+/* Gritty 90s CRT/locker-room vibe */
+:root {
+  --bg: #0b0f0c;
+  --fg: #d0ffd0;
+  --accent: #39ff14; /* toxic green */
+  --accent2: #ffcc00; /* penalty flag yellow */
+  --danger: #ff3b30;
+}
+
+html, body, .stApp {
+  background: radial-gradient(ellipse at top left, #0b0f0c 0%, #000000 70%);
+  color: var(--fg);
+  font-family: 'Courier New', monospace;
+}
+
+.crt-title {
+  font-size: 2.2rem;
+  text-shadow: 0 0 5px var(--accent), 0 0 18px var(--accent);
+  border-bottom: 2px dashed var(--accent2);
+  padding: 8px 0 12px 0;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+
+/* Subtle scanlines */
+.stApp::after {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0.03) 2px,
+    rgba(0,0,0,0.05) 3px,
+    rgba(0,0,0,0.05) 4px
+  );
+  pointer-events: none;
+}
+
+/* Widgets */
+.css-1cypcdb, .stSelectbox, .stTextInput, .stNumberInput input {
+  background: #0b0f0c !important;
+  color: var(--fg) !important;
+  border: 1px solid var(--accent2) !important;
+  border-radius: 4px;
+}
+
+/* Dataframe tweaks */
+[data-testid="stDataFrame"] {
+  border: 1px solid var(--accent2);
+  box-shadow: 0 0 10px rgba(57,255,20,0.2);
+}
